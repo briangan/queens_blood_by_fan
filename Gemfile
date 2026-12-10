@@ -8,6 +8,7 @@ gem 'rails', '~> 7.2'
 gem 'importmap-rails'
 gem 'hotwire-rails'
 gem 'turbo-rails'
+gem 'json', '< 3.0'
 
 # Use Puma as the app server
 gem 'puma', '~> 6.0'
@@ -38,6 +39,7 @@ gem 'bootstrap'
 gem 'sassc-rails'
 
 gem 'haml-rails'
+gem 'redcarpet'
 
 # Use SCSS for stylesheets
 gem 'sass-rails', '>= 6'
