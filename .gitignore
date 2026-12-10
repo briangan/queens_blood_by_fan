@@ -48,6 +48,7 @@ yarn-debug.log*
 .yarn-integrity
 .keep
 .browserlistrc
+/.vscode
 
 /public/packs
 /public/packs-test
